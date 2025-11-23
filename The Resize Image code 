@@ -5,3 +5,5 @@ w = int(input("Enter width: "))
 h = int(input("Enter height: "))
 img = img.resize((w, h))
 img.save("output.jpg")
+
+// thats it all
